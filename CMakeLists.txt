@@ -4,9 +4,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64")
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 
-project(TrajectoryBot VERSION 1.0.0)
+project(YourModName VERSION 1.0.0)
 
-add_library(${PROJECT_NAME} SHARED src/main.cpp)
+add_library(${PROJECT_NAME} SHARED src/your_file.cpp)
 
 if (NOT DEFINED ENV{GEODE_SDK})
     message(FATAL_ERROR "Unable to find Geode SDK! Please define GEODE_SDK environment variable.")
@@ -14,3 +14,6 @@ endif()
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 
 setup_geode_mod(${PROJECT_NAME})
+```[span_5](start_span)[span_5](end_span)
+
+http://googleusercontent.com/lmdx_content/RkzoWQIUSvlwlWCwujhuGyOGMvdzSVrxGvdxZVKGVRJqkvSsySlZNDCmCdxfVHfOVaWNbzCxoxtSWCmmetlWvQQkqgclQSDEBgTfjTLtJiMYphDtJpRkwjbxHAJQWRIfxMyuuCNVlVlsVgnaDYjwpDJtWkoWwsOOVtQZotLZFhbrdGpWTJJFqruwMEgZyqIYqncOcizMcWUNnSUqWKlBcuRaMZmlReeuLWjyxpPXSASErztPMpSJwttPFwnUPCDbUfYvbxVXFlbPcXpjkVuAGqXggPWZeOoIkWhbsNCteBhqPekZsCopsiZPgMfdPpGmEG5398

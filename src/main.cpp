@@ -14,7 +14,8 @@ class $modify(TBMenuLayer, MenuLayer) {
 
 class $modify(TBPlayLayer, PlayLayer) {
     bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    if (!PlayLayer::init(level, dontCreateObjects))
+    return false;
         log::info("TrajectoryBot active in level");
         return true;
     }

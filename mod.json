@@ -1,0 +1,31 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "android.trajectorybot",
+	"name": "TrajectoryBot",
+	"developer": "nikiaa",
+	"description": "Adaptive trajectory autocomplete: dual-path simulation, hazard X markers, attempt-by-attempt learning.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"show-paths": {
+			"type": "bool",
+			"name": "Show trajectories",
+			"default": true
+		},
+		"horizon": {
+			"type": "int",
+			"name": "Lookahead (frames)",
+			"default": 72,
+			"min": 30,
+			"max": 150
+		}
+	}
+}
